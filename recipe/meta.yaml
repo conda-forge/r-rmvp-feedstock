@@ -3,7 +3,7 @@
 
 package:
   name: r-rmvp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8be1c49f4d5166e4ec321c4265c774429258ea90a9ce900f42c6a9e8f0894ef8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
